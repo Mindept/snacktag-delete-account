@@ -1,1 +1,0 @@
-# snacktag-delete-account
